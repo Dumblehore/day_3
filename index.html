@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Comfort Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Outfit:wght@200;300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-grain"></div>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>Your Comfort Companion</h1>
+            <p class="subtitle">You're doing great. Stay soft, stay still.</p>
+        </header>
+
+        <section class="card mood-checkin">
+            <h2>How are you feeling?</h2>
+            <div class="mood-buttons">
+                <button class="pill" data-mood="crampy">😔 Crampy</button>
+                <button class="pill" data-mood="tired">😴 Tired</button>
+                <button class="pill" data-mood="emotional">🥲 Emotional</button>
+                <button class="pill" data-mood="irritable">😤 Irritable</button>
+                <button class="pill" data-mood="okayish">🌿 Okay-ish</button>
+            </div>
+            <div id="mood-response" class="response-message hidden"></div>
+        </section>
+
+        <section class="card breathing">
+            <h2>Take a deep breath</h2>
+            <div class="breathing-container">
+                <div class="breathing-circle">
+                    <span id="breathing-text">Ready</span>
+                </div>
+            </div>
+            <button id="breathe-btn" class="primary-btn">Start Breathing</button>
+        </section>
+
+        <section class="card heating-pad">
+            <h2>Heating Pad Timer</h2>
+            <p class="timer-desc">20 minutes to relax. We'll let you know when it's time for a break.</p>
+            <div class="timer-display">
+                <svg class="timer-ring" width="120" height="120">
+                    <circle class="timer-ring-bg" cx="60" cy="60" r="54"></circle>
+                    <circle class="timer-ring-progress" cx="60" cy="60" r="54"></circle>
+                </svg>
+                <div class="time-text" id="time-display">20:00</div>
+            </div>
+            <div class="timer-controls">
+                <button id="timer-btn" class="primary-btn">Start Timer</button>
+                <button id="timer-reset" class="secondary-btn hidden">Reset</button>
+            </div>
+        </section>
+
+        <section class="card affirmations">
+            <h2>Gentle Reminders</h2>
+            <div class="carousel-container" id="affirmation-carousel">
+                <div class="affirmation-text" id="affirmation-text">Rest is productive.</div>
+            </div>
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </section>
+
+        <section class="card checklist">
+            <h2>Comfort Checklist</h2>
+            <ul class="task-list">
+                <li class="task-item">
+                    <div class="custom-checkbox"></div>
+                    <span>Drink some warm water</span>
+                </li>
+                <li class="task-item">
+                    <div class="custom-checkbox"></div>
+                    <span>Take meds if you need them</span>
+                </li>
+                <li class="task-item">
+                    <div class="custom-checkbox"></div>
+                    <span>Change pad/tampon</span>
+                </li>
+                <li class="task-item">
+                    <div class="custom-checkbox"></div>
+                    <span>Eat something warm</span>
+                </li>
+                <li class="task-item">
+                    <div class="custom-checkbox"></div>
+                    <span>Rest without guilt</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
